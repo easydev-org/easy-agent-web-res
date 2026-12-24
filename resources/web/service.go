@@ -19,7 +19,7 @@ func New(be Backend) *Service {
 		be = NewFake()
 	}
 	s := &Service{be: be}
-	svc := arp.New(ServiceID, "1.0.0")
+	svc := arp.New(ServiceID, "0.0.1")
 	svc.Description = "Stateless web resource: search + fetch (no state, shared)."
 	svc.Resource(arp.ResourceType{Type: WebType, Stateful: false,
 		Description: "Web search/fetch. Resource id: web (shared, stateless)."})
