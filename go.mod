@@ -3,7 +3,7 @@ module github.com/easydev-org/easy-agent-web-res
 go 1.24
 
 require (
-	github.com/easydev-org/easy-agent-core v0.0.0
+	github.com/easydev-org/easy-agent-core v0.2.0
 	github.com/nats-io/nats.go v1.39.1
 )
 
@@ -15,5 +15,3 @@ require (
 	golang.org/x/sys v0.30.0 // indirect
 	golang.org/x/text v0.21.0 // indirect
 )
-
-// replace github.com/easydev-org/easy-agent-core => ../easy-agent-core  (uncomment for local dev)
